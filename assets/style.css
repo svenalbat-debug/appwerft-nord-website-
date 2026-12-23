@@ -116,3 +116,11 @@ mark.ph { background: #FFE58A; color: #5A4500; padding: 0 4px; border-radius: 4p
   section { padding: 56px 0; }
   .app-card { padding: 24px; }
 }
+
+/* Social Media */
+.social { display: flex; gap: 8px; }
+.site-footer .social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border-radius: 12px; background: rgba(255,255,255,0.08); }
+.site-footer .social a:hover { background: rgba(255,255,255,0.18); text-decoration: none; }
+.social svg { width: 22px; height: 22px; }
+.social-line { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.social-line svg { width: 20px; height: 20px; flex: none; }
