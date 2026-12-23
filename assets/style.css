@@ -124,3 +124,8 @@ mark.ph { background: #FFE58A; color: #5A4500; padding: 0 4px; border-radius: 4p
 .social svg { width: 22px; height: 22px; }
 .social-line { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
 .social-line svg { width: 20px; height: 20px; flex: none; }
+
+.app-social { display: flex; gap: 16px; flex-wrap: wrap; margin-top: auto; }
+.app-social a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 600; font-size: 15px; }
+.app-social svg { width: 20px; height: 20px; }
+.app-social + .btn { margin-top: 0; }
